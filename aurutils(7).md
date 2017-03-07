@@ -9,43 +9,43 @@ PROGRAMS
 
 The below gives a short overview; see the respective documentation for details.
 
-aurbuild1
+aurbuild(1)
 
     Build packages to a local repository
 
-aurchain1
+aurchain(1)
 
     Solve and order dependencies using the AUR RPC
 
-aurcheck1
+aurcheck(1)
 
     Check packages in a given repository for AUR updates
 
-aurfetch1
+aurfetch(1)
 
     Download objects from an AUR repository
 
-aurgrep1
+aurgrep(1)
 
     Print lines matching a pattern in the AUR package list
 
-aurqueue1
+aurqueue(1)
 
     Order dependencies using .SRCINFO files
 
-aursearch1
+aursearch(1)
 
     Search for AUR packages
 
-aursift1
+aursift(1)
 
     Filter packages in the Arch Linux repositories
 
-aursync1
+aursync(1)
 
     Download and build AUR packages automatically
 
-officer1
+officer(1)
 
     Run pacman only considering the official repositories
 
